@@ -1,0 +1,7 @@
+{
+  "name": "GarageFlow - Pro Maintenance SaaS",
+  "description": "A high-end multi-tenant garage management system with invoicing, WhatsApp integration, and AI-powered maintenance summaries.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
